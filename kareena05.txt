@@ -1,0 +1,28 @@
+import time
+
+import sys
+
+def print_lyrics():
+    lyrics=[
+        " ALLAH TERA HAI EHSAN ",
+        "ROZAY NAMAZIAN AUR QURAN",
+        "HAIN YEAH SAB ROH-E-RAMZAN",
+        "NOOR E RAMZAN ,NOOR E RAMZAN "
+        "tu ek tohfa hai khuda ka ...."
+    ]
+
+    delays =[1.0,1.0,1.0,1.0]
+
+    print("Arz kiya hai ....:\n")
+    time.sleep(1.5)
+
+    for i,line in enumerate(lyrics):
+        for char in line:
+            sys.stdout.write(char)
+            sys.stdout.flush()
+            time.sleep(0.2)
+
+        print()
+        time.sleep(delays[i])
+print_lyrics()
+
